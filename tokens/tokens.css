@@ -1,0 +1,13 @@
+/* BabyBeats brand tokens v0.1.0 - generated from tokens.json at release; do not edit by hand. */
+:root {
+  --bb-color-pink: #D469AB;
+  --bb-color-pink-deep: #A33F7E;
+  --bb-color-blush: #FCF6FB;
+  --bb-color-blue: #1F7FB3;
+  --bb-color-blue-soft: #E3F3FC;
+  --bb-color-plum: #4A2A45;
+  --bb-color-charcoal: #2E2E2F;
+  --bb-color-white: #FFFFFF;
+  --bb-font-heading: "Playfair Display", Georgia, serif;
+  --bb-font-body: "Lato", Arial, Helvetica, sans-serif;
+}
