@@ -8,6 +8,9 @@
   --bb-color-plum: #4A2A45;
   --bb-color-charcoal: #2E2E2F;
   --bb-color-white: #FFFFFF;
+  --bb-color-inactive: #D4D2D8;
+  --bb-color-logo-blue: #51B3E6;
+  --bb-color-logo-pink: #D468AC;
   --bb-font-heading: "Playfair Display", Georgia, serif;
   --bb-font-body: "Lato", Arial, Helvetica, sans-serif;
 }

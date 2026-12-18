@@ -77,12 +77,14 @@ Use only these colours:
 |---|---|---|
 | BabyBeats Pink | #D469AB | Main brand colour - shapes, highlights, large headings |
 | Deep Pink | #A33F7E | Headings, prices, buttons, small labels |
-| Blush White | #FCF6FB | Backgrounds and panels |
+| Blush | #FCF6FB | Backgrounds and panels |
 | BabyBeats Blue | #1F7FB3 | Small accents only - ticks, icons |
 | Soft Blue | #E3F3FC | Information boxes, tags |
 | Plum | #4A2A45 | Dark panels and footers |
 | Charcoal | #2E2E2F | Body text |
 | White | #FFFFFF | Text on dark colours, clean backgrounds |
+
+The logo files use their own, slightly different pink (#D468AC) and blue (#51B3E6). These are only for the logo - never use them anywhere else. Inactive (#D4D2D8) is only for the website and portal, for things that can't be clicked - never use it on posters or posts.
 
 Pink is noticed first; blue is a small accent, never an equal partner. No other colours - no neon, no black backgrounds, no other brands' colours.
 
@@ -91,14 +93,14 @@ Only these text-on-background pairings are allowed:
 | Background | Text colours allowed |
 |---|---|
 | White | Charcoal, Plum, Deep Pink |
-| Blush White | Charcoal, Plum, Deep Pink |
+| Blush | Charcoal, Plum, Deep Pink |
 | Soft Blue | Charcoal, Plum |
 | Deep Pink | White |
 | Plum | White |
 | BabyBeats Pink | White - large text only, such as a big heading |
 | BabyBeats Blue | White - large text only |
 
-Large text means about 24px or bigger, or 19px bold - on a poster, the headline, not the details. Put small text such as day, time and venue on White, Blush White or Soft Blue.
+Large text means about 24px or bigger, or 19px bold - on a poster, the headline, not the details. Put small text such as day, time and venue on White, Blush or Soft Blue.
 
 ## Fonts
 
@@ -112,7 +114,7 @@ Large text means about 24px or bigger, or 19px bold - on a poster, the headline,
 - **Only the official BabyBeats logo files may be used.** They are in the `logos/` folder of the BabyBeats brand kit: https://github.com/Baby-Beats/baby-beats-brand/tree/main/logos
 - **Never draw, generate, retype, trace or recreate the logo** - not even a "similar" one - and never change the official file's colours, shape or proportions, or add effects.
 - If the instructor has given you the official logo file, place it exactly as it is. If not, leave a clear space for it, usually top or bottom, and tell them to add the official file from the brand kit.
-- Use the full-colour logo on White or Blush White, and the white logo on photos or dark colours.
+- Use the full-colour logo on White or Blush, and the white logo on photos or dark colours.
 - Keep clear space around it at least the height of the B in BABYBEATS, and make it at least 120px wide on screen.
 - Write "BabyBeats [Town]" beside or under the logo in the brand font - never merged into it.
 
@@ -138,7 +140,7 @@ You can use the instructor's own real class photos, or AI-generated images. AI i
 ## Layout tips
 
 - One message per design: what, when, where, how to book.
-- Lots of white or Blush White space. Avoid busy backgrounds.
+- Lots of white or Blush space. Avoid busy backgrounds.
 - The booking link or "Book at babybeats.co.uk/instructors/their-name" goes at the bottom, clear and readable.
 - Instagram post 1080 x 1350px, story 1080 x 1920px, Facebook post 1200 x 630px, poster A4 portrait.
 

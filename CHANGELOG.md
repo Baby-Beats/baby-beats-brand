@@ -3,6 +3,7 @@
 ## Unreleased
 
 - Added the official full-colour logo, Before Birth logo and icon as SVG files in `logos/`. The white versions and PNGs are still to come.
+- Colour palette updated: Blush White renamed Blush, and three new colours - inactive (#D4D2D8) for disabled states on the website and portal, and logo-blue (#51B3E6) and logo-pink (#D468AC), which are only for the logo files.
 
 ## 0.1.0 - draft, 4 December 2026
 
