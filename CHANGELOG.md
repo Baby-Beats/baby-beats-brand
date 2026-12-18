@@ -2,7 +2,7 @@
 
 ## Unreleased
 
-- Added the official full-colour logo and icon as SVG files in `logos/`. The white versions and PNGs are still to come.
+- Added the official full-colour logo, Before Birth logo and icon as SVG files in `logos/`. The white versions and PNGs are still to come.
 
 ## 0.1.0 - draft, 4 December 2026
 

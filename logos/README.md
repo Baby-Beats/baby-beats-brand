@@ -7,6 +7,7 @@ These are the only BabyBeats logo files instructors may use. Never redraw, retyp
 | File | Use |
 |---|---|
 | `babybeats-logo-full-colour.svg` | The full logo, with BABYBEATS and babybeats.co.uk. On White or Blush White |
+| `babybeats-before-birth-logo-full-colour.svg` | The Before Birth logo, with BABYBEATS and BEFORE BIRTH. For Before Birth material, in place of the main logo. On White or Blush White |
 | `babybeats-icon-full-colour.svg` | The icon only - the ring with the mum and baby, no text. Where the full logo would be too small to read, such as profile pictures and app icons. On White or Blush White |
 
 ## Still to come
