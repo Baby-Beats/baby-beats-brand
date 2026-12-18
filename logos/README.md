@@ -6,9 +6,9 @@ These are the only BabyBeats logo files instructors may use. Never redraw, retyp
 
 | File | Use |
 |---|---|
-| `babybeats-logo-full-colour.svg` | The full logo, with BABYBEATS and babybeats.co.uk. On White or Blush White |
-| `babybeats-before-birth-logo-full-colour.svg` | The Before Birth logo, with BABYBEATS and BEFORE BIRTH. For Before Birth material, in place of the main logo. On White or Blush White |
-| `babybeats-icon-full-colour.svg` | The icon only - the ring with the mum and baby, no text. Where the full logo would be too small to read, such as profile pictures and app icons. On White or Blush White |
+| `babybeats-logo-full-colour.svg` | The full logo, with BABYBEATS and babybeats.co.uk. On White or Blush |
+| `babybeats-before-birth-logo-full-colour.svg` | The Before Birth logo, with BABYBEATS and BEFORE BIRTH. For Before Birth material, in place of the main logo. On White or Blush |
+| `babybeats-icon-full-colour.svg` | The icon only - the ring with the mum and baby, no text. Where the full logo would be too small to read, such as profile pictures and app icons. On White or Blush |
 
 ## Still to come
 
@@ -16,7 +16,7 @@ Files to add from Rob, once he has extended the guidelines with examples and rul
 
 | File | Use |
 |---|---|
-| `babybeats-logo-full-colour.png` | On White or Blush White |
+| `babybeats-logo-full-colour.png` | On White or Blush |
 | `babybeats-logo-white.svg` and `.png` | On photos and dark colours |
 
 PNG files are 2000px wide with a transparent background, for AI tools and Canva. Clear space: at least the height of the B in BABYBEATS. Minimum width: 120px on screen.
