@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Added the official full-colour logo and icon as SVG files in `logos/`. The white versions and PNGs are still to come.
+
 ## 0.1.0 - draft, 4 December 2026
 
 - First draft from Rob's Brand, Social Media and Marketing Guidelines (November 2026) and the decisions agreed with Rob on 3 December 2026: Deep Pink primary buttons, the approved colour pairings, Soft Pink removed.
