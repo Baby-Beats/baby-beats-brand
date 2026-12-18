@@ -16,7 +16,7 @@ The full guidelines from Rob and the Canva templates are in the instructor porta
 | `AI-BRIEF.md` | Paste or attach into an AI assistant. Also served at babybeats.co.uk/brand/ai-brief.txt |
 | `USING-WITH-AI.md` | Step-by-step for instructors using ChatGPT or Claude |
 | `tokens/tokens.json` | Colours, allowed text-on-background pairings and fonts - the source of truth |
-| `logos/` | The official logo files - full colour and white, SVG and PNG |
+| `logos/` | The official logo and icon files - see `logos/README.md` for which to use where |
 | `tokens/tokens.css` | CSS custom properties generated from `tokens.json` |
 | `CHANGELOG.md` | What changed in each version |
 
