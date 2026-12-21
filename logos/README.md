@@ -8,6 +8,9 @@ These are the only BabyBeats logo files instructors may use. Never redraw, retyp
 |---|---|
 | `babybeats-logo-full-colour.svg` | The full logo, with BABYBEATS and babybeats.co.uk. On White or Blush |
 | `babybeats-before-birth-logo-full-colour.svg` | The Before Birth logo, with BABYBEATS and BEFORE BIRTH. For Before Birth material, in place of the main logo. On White or Blush |
+| `babybeats-logo-horizontal-full-colour.svg` | The icon with BABYBEATS beside it in one line, in Plum. For wide, short spaces where the full logo would be too small, such as website headers and email signatures. On White or Blush |
+| `babybeats-wordmark-white.svg` | The BABYBEATS wordmark on its own, in White. On Plum and other dark backgrounds, such as the website footer |
+| `babybeats-wordmark-plum.svg` | The BABYBEATS wordmark on its own, in Plum. On White or Blush, where the icon is shown separately or isn't needed |
 | `babybeats-icon-full-colour.svg` | The icon only - the ring with the mum and baby, no text. Where the full logo would be too small to read, such as profile pictures and app icons. On White or Blush |
 
 ## Still to come
