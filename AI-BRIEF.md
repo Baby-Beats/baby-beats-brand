@@ -114,6 +114,7 @@ Large text means about 24px or bigger, or 19px bold - on a poster, the headline,
 - **Only the official BabyBeats logo files may be used.** They are in the `logos/` folder of the BabyBeats brand kit: https://github.com/Baby-Beats/baby-beats-brand/tree/main/logos
 - **Never draw, generate, retype, trace or recreate the logo** - not even a "similar" one - and never change the official file's colours, shape or proportions, or add effects.
 - If the instructor has given you the official logo file, place it exactly as it is. If not, leave a clear space for it, usually top or bottom, and tell them to add the official file from the brand kit.
+- Use the main BabyBeats logo unless the material is about something with its own official logo: Before Birth, Functional Foundations, BabyBeats Meets, BabyBeats Walks, Chad the Chick or the book. Then use that logo instead. If there is no official logo for it, use the main one - never make one.
 - Use the full-colour logo on White or Blush, and the white logo on photos or dark colours.
 - Keep clear space around it at least the height of the B in BABYBEATS, and make it at least 120px wide on screen.
 - Write "BabyBeats [Town]" beside or under the logo in the brand font - never merged into it.
